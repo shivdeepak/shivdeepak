@@ -28,6 +28,7 @@ Fluent across many stacks — but Python is home base.
 
 ## 🚀 Projects
 
+- [**Calligraphy Practice Sheet Generator**](https://practicesheets.org/) — generate your custom practice sheets for learning different calligraphy scripts
 - [**runbook**](https://github.com/shivdeepak/runbook) — skill that helps create and execute markdown runbooks
 - [**skillship**](https://github.com/shivdeepak/skillship) — package your SKILL.md into a portable agent skill
 - [**knowledge-base-builder**](https://github.com/shivdeepak/knowledge-base-builder) — turn any notes folder into an
