@@ -1,6 +1,6 @@
 # Hi, I'm Shiv 👋
 
-> **My purpose: to inspire people to create technology with joy and wonder.**
+> **My purpose in life is to inspire people to create technology with joy and wonder, and accelerate innovation.**
 
 I'm a Staff Software Engineer at **[You.com](https://you.com/home)**, working on AI search infrastructure. Over the past
 15+ years I've shipped zero-to-one products at startups — including as **employee #1 at
