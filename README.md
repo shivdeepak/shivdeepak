@@ -2,7 +2,7 @@
 
 > **My purpose in life is to inspire people to create technology with joy and wonder, and accelerate innovation.**
 
-I'm a Staff Software Engineer at **[You.com](https://you.com/home)**, working on AI search infrastructure. Over the past
+I'm a Principal Software Engineer at **[You.com](https://you.com/home)**, working on AI search infrastructure. Over the past
 15+ years I've shipped zero-to-one products at startups — including as **employee #1 at
 [HackerRank](https://hackerrank.com/)** and a two-time founder. I've also been an open-source contributor since my
 **Google Summer of Code 2011** project with the **[Sahana Software Foundation](https://sahanafoundation.org/)**.
@@ -29,22 +29,22 @@ Fluent across many stacks — but Python is home base.
 ## 🚀 Projects
 
 - [**Calligraphy Practice Sheet Generator**](https://practicesheets.org/) — generate your custom practice sheets for learning different calligraphy scripts
-- [**runbook**](https://github.com/shivdeepak/runbook) — skill that helps create and execute markdown runbooks
-- [**skillship**](https://github.com/shivdeepak/skillship) — package your SKILL.md into a portable agent skill
-- [**knowledge-base-builder**](https://github.com/shivdeepak/knowledge-base-builder) — turn any notes folder into an
+- [**Runbook**](https://shivdeepak.com/projects/runbook/) — skill that helps create and execute markdown runbooks
+- [**Skillship**](https://shivdeepak.com/projects/skillship/) — package your SKILL.md into a portable agent skill
+- [**Knowledge Base Builder**](https://shivdeepak.com/projects/knowledge-base-builder/) — turn any notes folder into an
   LLM-navigable knowledge base
-- [**self-documenting**](https://github.com/shivdeepak/self-documenting) — self-updating docs that help agents code
+- [**Self-Documenting**](https://shivdeepak.com/projects/self-documenting/) — self-updating docs that help agents code
   better
-- [**mcp-sniffer**](https://github.com/shivdeepak/mcp-sniffer) — Wireshark for MCP server development
-- [**hey**](https://github.com/shivdeepak/hey) — low-bandwidth command line AI chatbot
+- [**MCP Sniffer**](https://github.com/shivdeepak/mcp-sniffer) — Wireshark for MCP server development
+- [**Hey**](https://github.com/shivdeepak/hey) — low-bandwidth command line AI chatbot
 - [**Design System Generator**](https://www.figma.com/community/plugin/1344368111040867237/design-system-generator) —
   Figma plugin that generates color systems & button components
 
 ## ✍️ Writing
 
-- [How Inspiration Works](https://shivdeepak.com/posts/how-inspiration-works/)
-- [My Purpose](https://shivdeepak.com/posts/purpose/)
-- [My Communication Style](https://shivdeepak.com/posts/my-communication-style/)
+- [The Inspiration Playbook](https://shivdeepak.com/posts/how-inspiration-works/)
+- [Living with Purpose](https://shivdeepak.com/posts/purpose/)
+- [Communication Style](https://shivdeepak.com/posts/my-communication-style/)
 - [Remote MCP Servers are the real deal!](https://shivdeepak.com/posts/remote-mcp-servers-are-the-real-deal/)
 - [Python Development on Cursor](https://shivdeepak.com/posts/python-dev-on-cursor/)
 
